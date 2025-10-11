@@ -5,7 +5,7 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
-  base: '/aptos-book-vault-main--4-/',
+  base: '/Aptos-Library-Management/',
   server: {
     host: "::",
     port: 8080,
